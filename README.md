@@ -1,25 +1,25 @@
-# 🎈 Blank app template
+# Streamlit Starter App
 
-A simple Streamlit app template for you to modify!
+## Project Status
+Starter template / work in progress. This repository is a scaffold for future Streamlit applications, not a completed data science or AI project.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Current Functionality
+Displays a welcome title and a link to Streamlit documentation.
 
-### How to run it on your own machine
+## Stack
+Python 3.14 or newer, Streamlit and uv, as specified in pyproject.toml.
 
-Prerequisite: install `uv` if you don't already have it.
-
+## Run Locally
+With uv installed:
+```bash
+git clone https://github.com/maheshmk30061999-ai/blank-app.git
+cd blank-app
+uv sync
+uv run streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+## Next Steps
+Define a business problem, add data or model functionality, test the application and document its outputs before featuring it as a completed portfolio project.
 
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+## Attribution
+Based on the [Streamlit blank app template](https://blank-app-template.streamlit.app/).
