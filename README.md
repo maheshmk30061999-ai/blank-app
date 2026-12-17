@@ -3,6 +3,10 @@
 ## Project Status
 Starter template / work in progress. This repository is a scaffold for future Streamlit applications, not a completed data science or AI project.
 
+**Portfolio classification:** development scaffold only; excluded from the featured completed projects on the main profile. No analytics or ML implementation is claimed.
+
+[View source](streamlit_app.py)
+
 ## Current Functionality
 Displays a welcome title and a link to Streamlit documentation.
 
